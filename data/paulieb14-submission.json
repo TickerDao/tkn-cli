@@ -18,9 +18,7 @@
       "website": "https://zklink.io/",
       "github": "https://github.com/zkLinkProtocol",
       "description": "zkLink: A Multi-Chain Rollup Infrastructure Based on Zero-Knowledge Technology",
-      "_extra_chains": {
-        "zklink-nova": "0xc967dabf591b1f4b86cfc74996ead065867af19e"
-      }
+      "zklink-nova_address": "0xc967dabf591b1f4b86cfc74996ead065867af19e"
     },
     "MLN": {
       "token_address": "0xec67005c4e498ec7f55e092bd1d35cbc47c91892",
@@ -44,9 +42,7 @@
       "github": "https://github.com/celer-network/sgn-v2-contracts",
       "description": "\n\n",
       "arb1_address": "0x3a8b787f78d775aecfeea15706d4221b40f345ab",
-      "_extra_chains": {
-        "energi": "0x1833e138fadf220eb951a8590b8ba9058785ddde"
-      }
+      "energi_address": "0x1833e138fadf220eb951a8590b8ba9058785ddde"
     },
     "CFG": {
       "token_address": "0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
@@ -76,10 +72,8 @@
       "github": "https://github.com/bandprotocol/",
       "description": "Band is the data layer that trains AI engines and powers blockchain applications",
       "ftm_address": "0x46e7628e8b4350b2716ab470ee0ba1fa9e76c6c5",
-      "_extra_chains": {
-        "osmosis": "ibc/F867AE2112EFE646EC71A25CD2DFABB8927126AC1E19F1BBF0FF693A4ECA05DE",
-        "energi": "0xb2ef65460bf71a05d59fdf5e8f114a32d445d164"
-      }
+      "osmosis_address": "ibc/F867AE2112EFE646EC71A25CD2DFABB8927126AC1E19F1BBF0FF693A4ECA05DE",
+      "energi_address": "0xb2ef65460bf71a05d59fdf5e8f114a32d445d164"
     }
   }
 }
