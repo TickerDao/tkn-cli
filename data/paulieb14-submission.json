@@ -1,0 +1,85 @@
+{
+  "dataset": {
+    "ONDO": {
+      "token_address": "0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3",
+      "name": "Ondo",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
+      "website": "https://ondo.foundation/",
+      "twitter": "OndoFinance",
+      "github": "https://github.com/ondoprotocol/ondo-protocol",
+      "description": "The Ondo Foundation was founded in 2022 as an independently governed and nonprofit Cayman Islands Foundation Company with no beneficial owners"
+    },
+    "ZKL": {
+      "token_address": "0xfc385a1df85660a7e041423db512f779070fcede",
+      "name": "zkLink",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/34982/large/Logo1.png?1714980729",
+      "website": "https://zklink.io/",
+      "github": "https://github.com/zkLinkProtocol",
+      "description": "zkLink: A Multi-Chain Rollup Infrastructure Based on Zero-Knowledge Technology",
+      "_extra_chains": {
+        "zklink-nova": "0xc967dabf591b1f4b86cfc74996ead065867af19e"
+      }
+    },
+    "MLN": {
+      "token_address": "0xec67005c4e498ec7f55e092bd1d35cbc47c91892",
+      "name": "Enzyme",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/605/large/Enzyme_LinkedIn_Profile_Picture.png?1747249623",
+      "website": "https://enzyme.finance/",
+      "twitter": "enzymefinance",
+      "github": "https://github.com/enzymefinance/protocol",
+      "description": "MLN is the official token of Enzyme",
+      "arb1_address": "0x8f5c1a99b1df736ad685006cb6adca7b7ae4b514",
+      "matic_address": "0xa9f37d84c856fda3812ad0519dad44fa0a3fe207"
+    },
+    "CELR": {
+      "token_address": "0x4f9254c83eb525f9fcf346490bbb3ed28a81c667",
+      "name": "Celer Network",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/4379/large/Celr.png?1696504978",
+      "website": "https://www.celer.network/",
+      "twitter": "CelerNetwork",
+      "github": "https://github.com/celer-network/sgn-v2-contracts",
+      "description": "\n\n",
+      "arb1_address": "0x3a8b787f78d775aecfeea15706d4221b40f345ab",
+      "_extra_chains": {
+        "energi": "0x1833e138fadf220eb951a8590b8ba9058785ddde"
+      }
+    },
+    "CFG": {
+      "token_address": "0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
+      "name": "Centrifuge",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/55913/large/centrifuge.jpg?1747707741",
+      "website": "https://centrifuge.io/",
+      "twitter": "centrifuge",
+      "github": "https://github.com/centrifuge/"
+    },
+    "ARKM": {
+      "token_address": "0x6e2a43be0b1d33b726f0ca3b8de60b3482b8b050",
+      "name": "Arkham",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/30929/large/Arkham_Logo_CG.png?1696529771",
+      "website": "http://arkm.com/",
+      "twitter": "arkham",
+      "description": "Arkham is a cryptocurrency exchange and blockchain analytics platform offering a single site with everything a trader needs, including spot &amp; derivatives trading, intelligence &amp; analytics, and..."
+    },
+    "BAND": {
+      "token_address": "0xba11d00c5f74255f56a5e366f4f77f5a186d7f55",
+      "name": "Band",
+      "decimals": "18",
+      "avatar": "https://coin-images.coingecko.com/coins/images/9545/large/Band_Token.png?1754368504",
+      "website": "https://bandprotocol.com/",
+      "twitter": "bandprotocol",
+      "github": "https://github.com/bandprotocol/",
+      "description": "Band is the data layer that trains AI engines and powers blockchain applications",
+      "ftm_address": "0x46e7628e8b4350b2716ab470ee0ba1fa9e76c6c5",
+      "_extra_chains": {
+        "osmosis": "ibc/F867AE2112EFE646EC71A25CD2DFABB8927126AC1E19F1BBF0FF693A4ECA05DE",
+        "energi": "0xb2ef65460bf71a05d59fdf5e8f114a32d445d164"
+      }
+    }
+  }
+}
